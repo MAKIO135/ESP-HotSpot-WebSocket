@@ -89,8 +89,8 @@ void setup() {
   webSocket.setReconnectInterval(5000);
 
   board.init(Serial);
-  board.addSensor("clientID", getClientID);
-  board.addSensor("seconds", secondsPassed);
+  board.addFunctionSensor("clientID", getClientID);
+  board.addFunctionSensor("seconds", secondsPassed);
 }
 
 void loop() {
